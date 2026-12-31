@@ -1,0 +1,5 @@
+article=input("article :")
+prix=int(input("prix :"))
+quantité=int(input("quantité :"))
+print(prix*quantité)
+print(prix*10/100)
